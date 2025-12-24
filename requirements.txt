@@ -1,0 +1,9 @@
+pandas==2.3.3
+numpy==2.4.0
+gymnasium==1.2.3
+stable-baselines3==2.7.1
+torch==2.9.1
+pybit==5.13.0
+ta==0.11.0
+matplotlib==3.10.8
+tensorboard==2.20.0

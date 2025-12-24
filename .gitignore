@@ -1,0 +1,20 @@
+# Virtual env
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data and models
+data/
+models/
+reports/
+
+# Logs and runtime
+*.log
+*.pid
+
+# Jupyter
+.ipynb_checkpoints/
+
